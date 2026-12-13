@@ -1,6 +1,6 @@
 <div align="center">
 
-# AEGIS LOGIN
+# DYNABOOK LOGIN
 
 **Reverse-engineered hardware. A unified Linux login experience.**
 
@@ -14,7 +14,7 @@ Built on Dynabook. Designed for Linux.
 
 ## Overview
 
-Aegis Login is an open-source Linux authentication and greeter project originating from hardware research on the **Dynabook PORTEGE X40-J (PPH13D-07000LE1)**.
+Dynabook Login is an open-source Linux authentication and greeter project originating from hardware research on the **Dynabook PORTEGE X40-J (PPH13D-07000LE1)**.
 
 The goal is to build a modular Linux login platform with:
 
@@ -44,7 +44,7 @@ The project is in early development. Most authentication features are planned an
 
 ## Installation
 
-Aegis Login is currently a source-code development project. There are no official release packages yet.
+Dynabook Login is currently a source-code development project. There are no official release packages yet.
 
 Install the development tools for your distribution.
 
@@ -90,8 +90,8 @@ Package names and availability may vary between distributions.
 Clone the repository:
 
 ```bash
-git clone https://github.com/shanthaprasanth/aegis-login.git
-cd aegis-login
+git clone https://github.com/shanthaprasanth/dynabook-login.git
+cd dynabook-login
 ```
 
 Configure the project:
@@ -115,27 +115,27 @@ meson test -C build --print-errorlogs
 Check the version:
 
 ```bash
-./build/src/aegis-login --version
+./build/src/dynabook-login --version
 ```
 
 Expected output:
 
 ```text
-Aegis Login 0.1.0
+Dynabook Login 0.1.0
 ```
 
 Display help:
 
 ```bash
-./build/src/aegis-login --help
+./build/src/dynabook-login --help
 ```
 
 ## Architecture
 
-Aegis Login is designed around a shared authentication core, a greeter interface and independent display manager adapters.
+Dynabook Login is designed around a shared authentication core, a greeter interface and independent display manager adapters.
 
 ```text
-                    AEGIS LOGIN
+                    DYNABOOK LOGIN
                          |
                Authentication Core
                          |
@@ -185,7 +185,7 @@ The initial development foundation is in place.
 
 ### Completed
 
-- Created the Aegis Login GitHub repository.
+- Created the Dynabook Login GitHub repository.
 - Added the initial C++ application.
 - Added version reporting and a help command.
 - Configured the Meson build system.
@@ -204,7 +204,7 @@ A fingerprint icon and instruction text were added to the local Hyprlock configu
 ~/.config/hypr/hyprlock.conf
 ```
 
-This is a visual lock-screen customization on the development laptop. It is separate from Aegis Login itself and does not provide fingerprint authentication.
+This is a visual lock-screen customization on the development laptop. It is separate from Dynabook Login itself and does not provide fingerprint authentication.
 
 ## Security principles
 
@@ -245,7 +245,7 @@ License to be determined.
 
 <div align="center">
 
-**AEGIS LOGIN**
+**DYNABOOK LOGIN**
 
 Built on Dynabook. Designed for Linux.
 
