@@ -16,5 +16,5 @@ meson setup build --reconfigure --prefix="$PREFIX" 2>/dev/null || meson setup bu
 meson compile -C build
 meson test -C build --print-errorlogs
 sudo meson install -C build
-"$PREFIX/bin/dynabook-login" --version
+"$PREFIX/bin/tudorauth" --version
 echo "Installation successful!"

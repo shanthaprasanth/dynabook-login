@@ -1,2 +1,2 @@
-smoke_test = executable('dynabook-smoke-test', 'test_smoke.cpp')
-test('dynabook-smoke-test', smoke_test)
+smoke_test = executable('tudorauth-smoke-test', 'test_smoke.cpp')
+test('tudorauth-smoke-test', smoke_test)
